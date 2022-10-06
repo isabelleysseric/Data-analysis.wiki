@@ -7,9 +7,3 @@
     * [Discussion](https://github.com/isabelleysseric/Data-analysis/wiki#discussion)
     * [Conclusion](https://github.com/isabelleysseric/Data-analysis/wiki#conclusion)
     * [Référence](https://github.com/isabelleysseric/Data-analysis/wiki#references)
-
-
-**Dossiers**
-
-* [Science des données](https://github.com/isabelleysseric/Data-analysis/wiki/Science-des-donnees)
-* [Traitement de données massives](https://github.com/isabelleysseric/Data-analysis/wiki/Traitement-de-donnees-massives)
