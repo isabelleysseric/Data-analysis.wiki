@@ -10,3 +10,20 @@
 <br/>
 
 Welcome to the Data-analysis wiki!
+<br/>
+<br/>
+
+
+## Introduction
+<br/>
+<br/>
+
+## Conclusion
+<br/>
+<br/>
+
+
+## References
+<br/>
+<br/>
+
