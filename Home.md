@@ -1,4 +1,6 @@
-# Visualisation et analyse de données (graphes)
+# Visualisation et analyse de données (graphes)<br/>Réseaux sociaux, Environnement & intelligence affaires
+<br/>
+<br/>
 
 <p align='center'>
   <a href="https://github.com/isabelleysseric/Data-analysis">Data-analysis</a> (GitHub)
