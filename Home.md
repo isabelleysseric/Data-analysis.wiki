@@ -1,4 +1,4 @@
-# Visualisation et analyse de données (graphes)<br/>Réseaux sociaux, Environnement & intelligence affaires
+# Visualisation et analyse de données (graphes)<br/>*Réseaux sociaux, Environnement & intelligence affaires*
 <br/>
 <br/>
 
