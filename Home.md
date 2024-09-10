@@ -1,4 +1,4 @@
-<h1 align="center">Visualisation et analyse de données (graphes)<br><i>Réseaux sociaux, Environnement & intelligence affaires</i></h1>  
+<h1 align="center">Data visualization and analysis (graphs)<br><i>Social networks, Environment & business intelligence</i></h1>  
 
 <p align="center">
   <img 
